@@ -1,21 +1,21 @@
 body {
-    background-color: lightgreen;
+    background-color: rgb(188, 255, 188);
     font-family: Arial, sans-serif;
     text-align: center;
     padding: 20px;
 }
 
 .name {
-    font-size: 25px;
+    font-size: 35px;
     padding-bottom: 10px;
 }
 
 .details {
-    font-size: 18px;
+    font-size: 22px;
 }
 
 .details-link {
-    font-size: 15px;
-    color: red;
+    font-size: 18px;
+    color: rgb(166, 0, 255);
     text-decoration: none;
 }
