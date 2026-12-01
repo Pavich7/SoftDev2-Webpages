@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<about>
+    <name>Pavich Komansil</name>
+    <details>
+        <hobby>Hobby: Sleeping</hobby>
+        <movie>Movie: Interstellar</movie>
+        <music>Music: Champagne Supernova</music>
+    </details>
+</about>
