@@ -19,3 +19,9 @@ body {
     color: rgb(166, 0, 255);
     text-decoration: none;
 }
+
+.details-back {
+    font-size: 25px;
+    color: red;
+    text-decoration: none;
+}
