@@ -4,7 +4,8 @@
     <name>Pavich Komansil</name>
     <details>
         <hobby>Hobby: Sleeping</hobby>
-        <movie>Movie: Interstellar</movie>
-        <music>Music: Champagne Supernova</music>
+        <movie>Movie: <a xmlns="http://www.w3.org/1999/xhtml" href="https://www.imdb.com/title/tt0816692/">Interstellar</a></movie>
+        <music>Music: <a xmlns="http://www.w3.org/1999/xhtml" href="https://www.youtube.com/watch?v=tI-5uv4wryI">Champagne Supernova</a></music>
+        <back><a xmlns="http://www.w3.org/1999/xhtml" href="https://pavich7.github.io/SoftDev2-Webpages/company/">BACK</a></back>
     </details>
 </about>
