@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE about [
+  <!ELEMENT about (name, details)>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT details (hobby, movie, music, back)>
+  <!ELEMENT hobby (#PCDATA)>
+  <!ELEMENT movie (#PCDATA)>
+  <!ELEMENT music (#PCDATA)>
+  <!ELEMENT back (#PCDATA)>
+]>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<about>
+    <name>Pavich Komansil</name>
+    <details>
+        <hobby>Hobby: Sleeping</hobby>
+        <movie>Movie: Interstellar</movie>
+        <music>Music: Champagne Supernova</music>
+        <back>BACK</back>
+    </details>
+</about>
