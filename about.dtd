@@ -1,0 +1,10 @@
+<!ELEMENT about (name, details)>
+
+<!ELEMENT name (#PCDATA)>
+
+<!ELEMENT details (hobby, movie, music, back)>
+
+<!ELEMENT hobby (#PCDATA)*>
+<!ELEMENT movie (#PCDATA)*>
+<!ELEMENT music (#PCDATA)*>
+<!ELEMENT back (#PCDATA)*>

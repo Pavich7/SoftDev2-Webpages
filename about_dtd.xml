@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE about [
-  <!ELEMENT about (name, details)>
-  <!ELEMENT name (#PCDATA)>
-  <!ELEMENT details (hobby, movie, music, back)>
-  <!ELEMENT hobby (#PCDATA)>
-  <!ELEMENT movie (#PCDATA)>
-  <!ELEMENT music (#PCDATA)>
-  <!ELEMENT back (#PCDATA)>
-]>
+<!DOCTYPE about SYSTEM "about.dtd">
 <?xml-stylesheet type="text/css" href="style.css"?>
 <about>
     <name>Pavich Komansil</name>
